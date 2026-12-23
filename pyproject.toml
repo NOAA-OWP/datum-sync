@@ -9,7 +9,7 @@ authors = [{ name = "Quercus Hamlin", email = "qhamlin@asrcfederal.com" }]
 maintainers = [{ name = "Quercus Hamlin", email = "qhamlin@asrcfederal.com" }]
 dependencies = [
   "bmipy==2.0.1",
-  "geopandas==1.0.1",
+  "geopandas==1.1.2",
   "pyproj==3.7.1",
   "pydantic==2.11.4",
   "PyYAML==6.0.2",
